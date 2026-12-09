@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties_category_m2m">
+    <sys_properties_category_m2m action="INSERT_OR_UPDATE">
+        <category display_value="Loaner Request ">cba98f6978c113107f4497ab888b0d11</category>
+        <order>200</order>
+        <property display_value="x_cdltd_loaner_r_0.pickup.leadtime" name="x_cdltd_loaner_r_0.pickup.leadtime">9e1ac3a978c113107f4497ab888b0d87</property>
+        <sys_class_name>sys_properties_category_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 09:06:17</sys_created_on>
+        <sys_id>b08b47e978c113107f4497ab888b0d8a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdltd_loaner_r_0.pickup.leadtime.Loaner Request </sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5c1b77b8000113107f440ab5fde9c290</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</sys_scope>
+        <sys_update_name>sys_properties_category_m2m_b08b47e978c113107f4497ab888b0d8a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 09:06:17</sys_updated_on>
+    </sys_properties_category_m2m>
+</record_update>

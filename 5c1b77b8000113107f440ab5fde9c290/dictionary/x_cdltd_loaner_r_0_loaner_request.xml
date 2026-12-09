@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element audit="true" db_object_id="867c7bf8000113107f440ab5fde9c230" extends="task" label="Loaner Request" max_length="40" name="x_cdltd_loaner_r_0_loaner_request" type="collection">
+        <element label="Pick up reminder " max_length="255" name="pick_up_reminder" type="glide_date_time"/>
         <element choice="3" default="cmdb_ci_computer" label="Item Type" max_length="40" name="item_type" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Laptop" sequence="0" value="cmdb_ci_computer"/>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Loaner Request">6c2d733c000113107f440ab5fde9c283</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Loaner Tasks</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_cdltd_loaner_r_0_loaner_task</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_cdltd_loaner_r_0.admin</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 05:12:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1de59a21784113107f4497ab888b0df0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5c1b77b8000113107f440ab5fde9c290</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</sys_scope>
+        <sys_update_name>sys_app_module_1de59a21784113107f4497ab888b0df0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 05:12:01</sys_updated_on>
+        <timeline_page/>
+        <title>Loaner Tasks</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</application>
+        <file_path/>
+        <instance_id>d5735dc4c3859fd0d0265873e40131f0</instance_id>
+        <instance_name>nowlearning-nlinst04890178-9v2vf-0001</instance_name>
+        <name>sys_app_module_1de59a21784113107f4497ab888b0df0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Loaner Request">6c2d733c000113107f440ab5fde9c283</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Loaner Tasks</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_cdltd_loaner_r_0_loaner_task</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_cdltd_loaner_r_0.admin</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-09 05:12:01</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1de59a21784113107f4497ab888b0df0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Loaner Tasks</sys_name><sys_overrides/><sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5c1b77b8000113107f440ab5fde9c290</sys_package><sys_policy/><sys_scope display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</sys_scope><sys_update_name>sys_app_module_1de59a21784113107f4497ab888b0df0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-09 05:12:01</sys_updated_on><timeline_page/><title>Loaner Tasks</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-1488854957</payload_hash>
+        <record_name>Loaner Tasks</record_name>
+        <reverted_from/>
+        <source>d1e89081008113107f440ab5fde9c2f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 05:12:01</sys_created_on>
+        <sys_id>95e59a21784113107f4497ab888b0df2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a259373bb10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 05:12:01</sys_updated_on>
+        <type>Module</type>
+        <update_guid>dde59a21ca4113105ae019eb4711b4f1</update_guid>
+        <update_guid_history>dde59a21ca4113105ae019eb4711b4f1:-1488854957</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Loaner Tasks">a33d1aa5784113107f4497ab888b0d92</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 05:44:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>0b49c29f9e2c4ea8b0f216630f419721</sys_id>
+        <sys_metadata>1de59a21784113107f4497ab888b0df0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Tasks</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5c1b77b8000113107f440ab5fde9c290</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</sys_scope>
+        <sys_scope_delete display_value="">035d79ba64fc4b2080edad8583338710</sys_scope_delete>
+        <sys_update_name>sys_app_module_1de59a21784113107f4497ab888b0df0</sys_update_name>
+        <sys_update_version display_value="sys_app_module_1de59a21784113107f4497ab888b0df0">95e59a21784113107f4497ab888b0df2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 05:44:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
