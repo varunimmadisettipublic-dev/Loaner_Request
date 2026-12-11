@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn_parameters">
+    <sys_rest_message_fn_parameters action="INSERT_OR_UPDATE">
+        <name>text</name>
+        <rest_message_function display_value="Default GET">4584eddeb0c113107f44b6b72aa8d449</rest_message_function>
+        <sys_class_name>sys_rest_message_fn_parameters</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 09:33:09</sys_created_on>
+        <sys_id>37b4a112b00513107f44b6b72aa8d450</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>text</sys_name>
+        <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5c1b77b8000113107f440ab5fde9c290</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</sys_scope>
+        <sys_update_name>sys_rest_message_fn_parameters_37b4a112b00513107f44b6b72aa8d450</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 09:33:09</sys_updated_on>
+        <type>string</type>
+        <value>Solana Beach, CA</value>
+    </sys_rest_message_fn_parameters>
+</record_update>
