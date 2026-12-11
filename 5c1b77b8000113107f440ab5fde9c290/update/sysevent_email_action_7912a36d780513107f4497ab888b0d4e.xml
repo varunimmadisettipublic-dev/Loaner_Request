@@ -41,7 +41,9 @@
         <message_html><![CDATA[<p data-uuid="89810479e8f842068076a771695e52ed">Dear ${requested_for},</p>
 <p data-uuid="5fcfab5a214c4437af0e75fdbe47b225">The ${item_type} (${cmdb_ci}) is available for pick up at ${depot}.</p>
 <p data-uuid="0ad552a5a74a41fc8f0a867474da3d14">Your reservation is scheduled to begin ${start_date}. Please return the item to the same location you picked it up by ${end_date}.</p>
-<p data-uuid="65f145b3de1f41cbb602640dea0c2b3f">You will receive a return reminder notification.</p>]]></message_html>
+<p data-uuid="65f145b3de1f41cbb602640dea0c2b3f">You will receive a return reminder notification.</p>
+<p data-uuid="65f145b3de1f41cbb602640dea0c2b3f">&nbsp;</p>
+<p data-uuid="65f145b3de1f41cbb602640dea0c2b3f">${mail_script:x_cdltd_loaner_r_0_loaner_request_script_1}</p>]]></message_html>
         <message_list/>
         <message_text/>
         <name>Loaner Item pickup</name>
@@ -63,7 +65,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7912a36d780513107f4497ab888b0d4e</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Loaner Item pickup</sys_name>
         <sys_overrides/>
         <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">5c1b77b8000113107f440ab5fde9c290</sys_package>
@@ -71,7 +73,7 @@
         <sys_scope display_value="Loaner Request">5c1b77b8000113107f440ab5fde9c290</sys_scope>
         <sys_update_name>sysevent_email_action_7912a36d780513107f4497ab888b0d4e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-09 10:49:03</sys_updated_on>
+        <sys_updated_on>2026-12-10 10:43:38</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>
